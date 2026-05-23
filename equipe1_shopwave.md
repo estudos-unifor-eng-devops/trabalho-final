@@ -96,12 +96,12 @@ Resultado:
 
 ## Situação Atual
 
-  Métrica                Atual
-  ------------------- --------
-  Coverage                 28%
-  Tempo de pipeline     42 min
-  Deploys/dia               10
-  Bugs pós-release        Alto
+  | Métrica             |   Atual |
+  | ------------------- | -------- |
+  | Coverage            |     28% |
+  | Tempo de pipeline  |   42 min |
+  |  Deploys/dia       |        10 |
+  | Bugs pós-release   |     Alto |
 
 ------------------------------------------------------------------------
 
